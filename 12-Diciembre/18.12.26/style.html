@@ -1,0 +1,315 @@
+<style>
+  .stefa_lpnino__titulo {
+    font-family: Telefonica, Roboto, sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 48px;
+    color: #313235;
+    text-align: center;
+    margin: 0 0 8px;
+  }
+
+  .stefa_lpnino__subtitulo {
+    font-weight: 300;
+    font-style: Light;
+    font-size: 20px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #6b6c6f;
+    text-align: center;
+    margin: 0 0 32px;
+  }
+
+  .stefa_lpnino__card-texto {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #6b6c6f;
+    margin: 0;
+    max-width: 380px;
+  }
+
+  .stefa_lpnino_conecta__titulo {
+    font-family: Telefonica;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 40px;
+    letter-spacing: 0%;
+    color: #313235;
+    margin: 4px 0 0;
+  }
+
+  .stefa_lpnino_conecta__subtitulo {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #86888c;
+    margin: 0;
+  }
+
+  .stefa_lpnino_conecta__item-titulo {
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    color: #313235;
+    margin: 0 0 8px;
+  }
+
+  .stefa_lpnino_conecta__item-texto {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #6b6c6f;
+    margin: 0;
+  }
+
+  .stefa_lpnino_conecta__link,
+  .stefa_lpnino_conecta__link:visited {
+    display: inline-block;
+    margin-top: 16px;
+    padding-bottom: 2px;
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #019bef;
+    text-decoration: none;
+    border-bottom: 1px solid #019bef;
+  }
+
+  .stefa_lpnino_red__titulo {
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 40px;
+    line-height: 48px;
+    letter-spacing: 0%;
+    text-align: center;
+    text-align: center;
+    margin: 0 0 8px;
+    color: rgba(255, 255, 255, 1);
+  }
+
+  .stefa_lpnino_red__subtitulo {
+    font-family: Telefonica;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 20px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: rgba(255, 255, 255, 1);
+  }
+
+  .stefa_lpnino_red__tag {
+    display: inline-block;
+    padding: 2px 4px;
+    margin-bottom: 8px;
+    border-radius: 4px;
+    background-color: #e6f5fd;
+    color: #019bef;
+    font-family: Roboto, sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+  }
+
+  .stefa_lpnino_red__card-titulo {
+    font-family: Telefonica, Roboto, sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 48px;
+    letter-spacing: 0%;
+    color: #313235;
+    margin: 0 0 4px;
+  }
+
+  .stefa_lpnino_red__card-texto {
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #6b6c6f;
+    margin: 0;
+  }
+
+  .stefa_lpnino_emerg__titulo {
+    font-family: Telefonica, Roboto, sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 40px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #313235;
+    text-align: center;
+    margin: 0 0 8px;
+  }
+
+  .stefa_lpnino_emerg__subtitulo {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #313235;
+    text-align: center;
+    margin: 0 0 56px;
+  }
+
+  .stefa_lpnino_emerg__numero {
+    font-family: Telefonica, Roboto, sans-serif;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    color: #313235;
+    margin-bottom: 8px;
+    transition: color 0.2s ease;
+  }
+
+  @media screen and (max-width: 768px) {
+    .stefa_lpnino__titulo {
+      font-size: 32px;
+      line-height: 40px;
+      letter-spacing: 0%;
+    }
+
+    .stefa_lpnino__subtitulo {
+      font-size: 16px;
+      line-height: 24px;
+      margin-bottom: 24px;
+    }
+
+    .stefa_lpnino__card-titulo {
+      font-size: 24px;
+      line-height: 32px;
+      margin-bottom: 8px;
+    }
+
+    .stefa_lpnino__card-texto {
+      font-family: Roboto;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 24px;
+      letter-spacing: 0%;
+      color: #6b6c6f;
+      margin: 0;
+      max-width: 380px;
+    }
+
+    .stefa_lpnino_conecta__titulo {
+      font-size: 32px;
+      line-height: 32px;
+      margin: 0;
+    }
+
+    .stefa_lpnino_conecta__subtitulo {
+      font-family: Roboto, sans-serif;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 24px;
+      color: #86888c;
+      margin: 0;
+    }
+
+    .stefa_lpnino_conecta__item-titulo {
+      font-weight: 700;
+      font-size: 18px;
+      line-height: 24px;
+      letter-spacing: 0%;
+      text-align: center;
+      margin-bottom: 4px;
+    }
+
+    .stefa_lpnino_conecta__item-texto {
+      font-family: Roboto;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+      letter-spacing: 0%;
+      text-align: center;
+      color: #6b6c6f;
+      margin: 0;
+    }
+
+    .stefa_lpnino_red__titulo {
+      font-size: 32px;
+      line-height: 40px;
+      max-width: 280px;
+      margin: 0 auto 12px;
+    }
+    .stefa_lpnino_red__subtitulo {
+      font-size: 16px;
+      line-height: 26px;
+      margin-bottom: 24px;
+    }
+    .stefa_lpnino_red__tag {
+      font-family: Roboto;
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 20px;
+      letter-spacing: 0%;
+      text-align: center;
+      margin-bottom: 12px;
+    }
+    .stefa_lpnino_red__card-titulo {
+      font-family: Telefonica;
+      font-weight: 400;
+      font-size: 24px;
+      line-height: 32px;
+      letter-spacing: 0%;
+    }
+    .stefa_lpnino_red__card-texto {
+      font-family: Roboto;
+      font-weight: 700;
+      font-size: 16px;
+      line-height: 24px;
+      letter-spacing: 0%;
+    }
+    .stefa_lpnino_emerg__titulo {
+      font-family: Telefonica;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 40px;
+      letter-spacing: 0%;
+      text-align: center;
+      margin: 0 auto 8px;
+    }
+    .stefa_lpnino_emerg__subtitulo {
+      max-width: 300px;
+      font-family: Roboto;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 24px;
+      letter-spacing: 0%;
+      text-align: center;
+    }
+    .stefa_lpnino_emerg__numero {
+      font-size: 24px;
+      line-height: 28px;
+      margin-bottom: 4px;
+    }
+    .stefa_lpnino_emerg__nombre {
+      font-family: Roboto;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+      letter-spacing: 0%;
+      text-align: center;
+      color: #313235;
+    }
+  }
+</style>
